@@ -7,14 +7,17 @@ authors:
     given-names: "Michał"
     affiliation: "Military University of Technology, Warsaw, Poland"
     email: "michal.glet@wat.edu.pl"
+    orcid: "https://orcid.org/0000-0002-0618-9655"
   - family-names: "Kaczyński"
     given-names: "Kamil"
     affiliation: "Military University of Technology, Warsaw, Poland"
     email: "kamil.kaczynski@wat.edu.pl"
+    orcid: "https://orcid.org/0000-0002-8540-5538"
   - family-names: "Pontaza"
     given-names: "Ricardo"
     affiliation: "Technology Innovation Institute (TII), Abu Dhabi, UAE"
     email: "ricardo.pontaza@tii.ae"
+    orcid: "https://orcid.org/0000-0002-5858-8180"
 repository-code: "https://github.com/drhl/rijndael256-swar-fft-cryptanalysis"
 license: MIT
 keywords:
