@@ -1,0 +1,77 @@
+{
+  "target_sigma": 5.5,
+  "gpu_device": "b'NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition'",
+  "exp1_4r_anubis": {
+    "name": "4R ANUBIS",
+    "z_theory": 5.5,
+    "var_h1_over_h0": 1.000001,
+    "elapsed_sec": 145.25,
+    "H1_reduced": {
+      "n_structs": 3863876,
+      "n_cp": 989152256,
+      "n_pairs": 126116912640,
+      "mean": 0.00446019412793481,
+      "var": 67002.37389052879,
+      "z_emp": 6.119
+    },
+    "H0_full_control": {
+      "n_structs": 3863876,
+      "n_cp": 989152256,
+      "n_pairs": 126116912640,
+      "mean": -0.0006443355282011647,
+      "var": 67002.31754531428,
+      "z_emp": -0.884
+    }
+  },
+  "exp2_4r_aes128": {
+    "name": "4R AES-128",
+    "z_theory": 5.5,
+    "var_h1_over_h0": 0.999999,
+    "elapsed_sec": 2368.85,
+    "H1_reduced": {
+      "n_structs": 56953262,
+      "n_cp": 14580035072,
+      "n_pairs": 1858954471680,
+      "mean": 0.00027256366607800593,
+      "var": 4544.621387818949,
+      "z_emp": 5.513
+    },
+    "H0_full_control": {
+      "n_structs": 56953262,
+      "n_cp": 14580035072,
+      "n_pairs": 1858954471680,
+      "mean": -1.759716342062549e-05,
+      "var": 4544.627251650295,
+      "z_emp": -0.356
+    }
+  },
+  "exp3_5r_rijndael256": {
+    "name": "5R RIJNDAEL-256",
+    "z_theory": 5.5,
+    "var_h1_over_h0": 0.999999,
+    "elapsed_sec": 8903.2,
+    "H1_reduced": {
+      "n_structs": 113907476,
+      "n_cp": 29160313856,
+      "n_pairs": 3717940016640,
+      "mean": 0.00016649274090462315,
+      "var": 2272.326838961137,
+      "z_emp": 6.735
+    },
+    "H0_full_control": {
+      "n_structs": 113907476,
+      "n_cp": 29160313856,
+      "n_pairs": 3717940016640,
+      "mean": 4.454825378478946e-05,
+      "var": 2272.329812153332,
+      "z_emp": 1.802
+    }
+  },
+  "exp4_512cp_5r_rijndael256_full_k5": {
+    "total_cp": 512,
+    "keys_searched": 34359738368,
+    "master_key_hex": "3aa74346c578d6242ea4f7fe3191260b9c300662c0ecc39d0600b9f7b7a5f9ac",
+    "elapsed_sec": 4.93,
+    "pass": true
+  }
+}

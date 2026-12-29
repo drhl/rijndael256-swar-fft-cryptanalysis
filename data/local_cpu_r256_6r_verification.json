@@ -1,0 +1,31 @@
+{
+  "test1_official_tvs_and_1000_random": "PASS",
+  "test2_gpu_kernel_mirror_unit_65536_keys": "PASS (0/65536 bit mismatches)",
+  "test3_blind_6r_e2e_full_256bit_mk": {
+    "rounds": 6,
+    "data_cp": 100663296,
+    "k0_blind_window": 2,
+    "keys_searched_per_col": 8589934592,
+    "oracle_sec": 13.706,
+    "solver_sec": 297.374,
+    "ks_2p16_sec": 0.00900,
+    "ks_trials": 23832,
+    "chk32_ok": true,
+    "chk06_ok": true,
+    "mk_recovered_hex": "2d1909f95180f023d461536e32724f4a1a54a2455cdeaa04ff57b8dd31082cbb",
+    "mk_true_hex": "2d1909f95180f023d461536e32724f4a1a54a2455cdeaa04ff57b8dd31082cbb",
+    "exact_match": true,
+    "verify_pair_0": {"pt": "00000096280e8a7155120e7fe2d91740370eb4a1067946bad032bbdf8c699d13", "ct": "119c538aa870da2433d650b207369cd2986c0b9e440a78211bd7c79661485474"},
+    "verify_pair_1": {"pt": "01000096280e8a7155120e7fe2d91740370eb4a1067946bad032bbdf8c699d13", "ct": "11ca2a2033d0a0c2cacc28e3c38fb8f3c8fe1317a3dc581ad392cecd8f357f62"}
+  },
+  "test4_live_7r_full_2p32_structure": {
+    "executed": true,
+    "plaintexts_encrypted": 4294967296,
+    "oracle_sec": 160.812,
+    "check_sec": 3.312,
+    "true_key_8_xors": [0,0,0,0,0,0,0,0],
+    "wrong_key_8_xors": [18,83,152,237,165,135,183,138],
+    "pass": true
+  },
+  "total_elapsed_sec": 478.558
+}

@@ -1,0 +1,27 @@
+# Python / build / temporary artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.o
+*.obj
+*.exe
+*.out
+*.so
+*.dll
+*.dylib
+build/
+dist/
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# Exclude manuscript / document artifacts from the public code repository
+*.tex
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz

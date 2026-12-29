@@ -1,0 +1,28 @@
+{
+  "test1_anubis128_kats_and_ks": "PASS (NESSIE fe..fe + T0[0..1] + 300/300 KS-Inv + 1000x T-table==Ref)",
+  "test2_rijndael192_kats_and_ks": "PASS (KAT1 00..00 + KAT2 00..17 + 300/300 KS-Inv + 1000x T-table==Ref)",
+  "test3_gpu_mirror_bit_exactness": {"anubis128_mismatches": 0, "rijndael192_mismatches": 0, "keys_checked_each": 65536, "sec": 5.857},
+  "test4_anubis128_5r_blind_e2e": {
+    "rounds": 5, "data_cp": 100663296, "blind_k0_window": 2, "keys_searched_total": 34359738368,
+    "mk_recovered_hex": "910b7721d8b96df81f8cb2b8c64bebc6", "mk_true_hex": "910b7721d8b96df81f8cb2b8c64bebc6", "exact_match": true,
+    "eq_k4_bytes_matched": 16, "sec": 178.47,
+    "verify_pair_0": {"pt": "00c39df6002b7cce00df5f934a75c7d8", "ct": "69eb3c7065f99d7b11c0bf194a147bf2"},
+    "verify_pair_1": {"pt": "01c39df6002b7cce00df5f934a75c7d8", "ct": "d921f7ef7b17e06c5944072b76230ff2"}
+  },
+  "test5_anubis128_6r_real_2p32_structure": {
+    "rounds": 6, "plaintexts": 4294967296, "encrypt_sec": 76.33, "total_sec": 82.45,
+    "true_40b_keys_zero": 16, "total_bytes_checked": 16, "wrong_controls_nonzero": 16
+  },
+  "test6_rijndael192_5r_blind_e2e": {
+    "rounds": 5, "data_cp": 100663296, "blind_k0_window": 2, "keys_searched_total": 51539607552,
+    "mk_recovered_hex": "9f2a5c559bee442e7b3a9195c6d36ea745621e26d954c76c", "mk_true_hex": "9f2a5c559bee442e7b3a9195c6d36ea745621e26d954c76c", "exact_match": true,
+    "eq_k4_bytes_matched": 24, "sec": 254.99,
+    "verify_pair_0": {"pt": "0000002453ddb4fa7ff38853d1e7b39387e7330fd86feae2", "ct": "7c454b9976f125fc8222890d4416d382626112bd2bacefc3"},
+    "verify_pair_1": {"pt": "0100002453ddb4fa7ff38853d1e7b39387e7330fd86feae2", "ct": "b810edfa0dfcfa3caabbbbb200fefdd754815904295ff072"}
+  },
+  "test7_rijndael192_6r_real_2p32_structure": {
+    "rounds": 6, "plaintexts": 4294967296, "encrypt_sec": 126.28, "total_sec": 135.79,
+    "true_40b_keys_zero": 24, "total_bytes_checked": 24, "wrong_controls_nonzero": 24
+  },
+  "total_elapsed_sec": 657.71
+}

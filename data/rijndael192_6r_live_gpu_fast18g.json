@@ -1,0 +1,39 @@
+{
+  "cipher": "Rijndael-192",
+  "rounds": 6,
+  "seed": 20260802,
+  "mem_mode": "fast18g",
+  "n_gpus": 2,
+  "data_structures": 6,
+  "data_total_cp": 25769803776,
+  "oracle_peak_vram_gib_per_gpu": 9.0,
+  "solver_peak_vram_gib_per_gpu": 11.83,
+  "overall_peak_vram_gib_per_gpu": 11.83,
+  "oracle_sec": 16.1021,
+  "solver_6col_sec": 136.7643,
+  "bonus_q123_sec": 0.2024,
+  "ks_o1_sec": 2e-06,
+  "total_sec": 153.2196,
+  "branch_times_sec": [
+    22.488,
+    22.766,
+    22.915,
+    22.899,
+    22.851,
+    22.845
+  ],
+  "ks_trials": 1,
+  "eq_k_rm1_bytes_matched": 24,
+  "mk_recovered_hex": "40ebc7eb6d5a5e4db00dcb8fd9b70e35b4b115ab40a419b1",
+  "mk_true_hex": "40ebc7eb6d5a5e4db00dcb8fd9b70e35b4b115ab40a419b1",
+  "exact_match": true,
+  "verify_pair_0": {
+    "pt": "001dee1c7800b9a912b4005990ddda00354594892970d6bb",
+    "ct": "f484e1657853e0fa31e87b758b416feed027fa0897ef4291"
+  },
+  "verify_pair_1": {
+    "pt": "011dee1c7800b9a912b4005990ddda00354594892970d6bb",
+    "ct": "58373b147bd75c2cc6f164fb1789f46ce718ae71f0f04b1a"
+  },
+  "independent_python_verification": "PASS (Official KATs + both (P,C) pairs + 24/24 K'_{R-1} + MK bit-for-bit match)"
+}

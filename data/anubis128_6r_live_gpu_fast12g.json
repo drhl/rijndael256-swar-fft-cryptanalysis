@@ -1,0 +1,37 @@
+{
+  "cipher": "Anubis-128",
+  "rounds": 6,
+  "seed": 20260801,
+  "mem_mode": "fast12g",
+  "n_gpus": 2,
+  "data_structures": 6,
+  "data_total_cp": 25769803776,
+  "oracle_peak_vram_gib_per_gpu": 6.0,
+  "solver_peak_vram_gib_per_gpu": 8.83,
+  "overall_peak_vram_gib_per_gpu": 8.83,
+  "oracle_sec": 10.7187,
+  "solver_4col_sec": 86.9304,
+  "bonus_q123_sec": 0.138,
+  "ks_o1_sec": 6e-06,
+  "total_sec": 97.9534,
+  "branch_times_sec": [
+    21.153,
+    21.611,
+    21.907,
+    22.26
+  ],
+  "ks_trials": 1,
+  "eq_k_rm1_bytes_matched": 16,
+  "mk_recovered_hex": "a7fd1dca2a9cf204eb96adf96bfc6539",
+  "mk_true_hex": "a7fd1dca2a9cf204eb96adf96bfc6539",
+  "exact_match": true,
+  "verify_pair_0": {
+    "pt": "00e303b2000afe120029d542009ff54c",
+    "ct": "5d283622908f847871d1cdd2025e201e"
+  },
+  "verify_pair_1": {
+    "pt": "01e303b2000afe120029d542009ff54c",
+    "ct": "dcc2be252f9f5452761ebf0172125eda"
+  },
+  "independent_python_verification": "PASS (Official NESSIE KATs + both (P,C) pairs + 16/16 K'_{R-1} + MK bit-for-bit match)"
+}

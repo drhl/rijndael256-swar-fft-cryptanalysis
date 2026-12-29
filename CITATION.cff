@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Practical End-to-End Key Recovery on 7-Round Rijndael-256: MC-Output Zero-Sums, Bit-Sliced Partial-Sum/FWHT, and Improved Integral Attacks up to 9 Rounds — Reproducibility Repository"
+message: "If you use this verification suite, dual-GPU CUDA engines, or archived benchmark logs in your research, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: "Glet"
+    given-names: "Michał"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    email: "michal.glet@wat.edu.pl"
+  - family-names: "Kaczyński"
+    given-names: "Kamil"
+    affiliation: "Military University of Technology, Warsaw, Poland"
+    email: "kamil.kaczynski@wat.edu.pl"
+  - family-names: "Pontaza"
+    given-names: "Ricardo"
+    affiliation: "Technology Innovation Institute (TII), Abu Dhabi, UAE"
+    email: "ricardo.pontaza@tii.ae"
+repository-code: "https://github.com/drhl/rijndael256-swar-fft-cryptanalysis"
+license: MIT
+keywords:
+  - Rijndael-256
+  - Rijndael-192
+  - Anubis-128
+  - AES-128
+  - Integral Cryptanalysis
+  - Partial Sums
+  - Fast Walsh-Hadamard Transform
+  - SWAR
+  - GPU Cryptanalysis
