@@ -5,7 +5,8 @@ This repository contains the complete, self-contained verification scripts, dual
 > **Practical End-to-End Key Recovery on 7-Round Rijndael-256: MC-Output Zero-Sums, Bit-Sliced Partial-Sum/FWHT, and Improved Integral Attacks up to 9 Rounds**
 
 **Authors:** Michał Glet (Military University of Technology, Warsaw, Poland), Kamil Kaczyński (Military University of Technology, Warsaw, Poland), Ricardo Pontaza (Technology Innovation Institute (TII), Abu Dhabi, UAE)  
-**Repository:** <https://github.com/drhl/rijndael256-swar-fft-cryptanalysis>
+**Repository:** <https://github.com/drhl/rijndael256-swar-fft-cryptanalysis>  
+**Interactive Attack Visualizer (GitHub Pages):** <https://drhl.github.io/rijndael256-swar-fft-cryptanalysis/>
 
 All full-round versions of the analyzed standards (**Rijndael-256** 14R, **Rijndael-192** 12R, **Anubis-128** 12R, and **AES-128** 10R) remain secure.
 
@@ -28,7 +29,8 @@ All full-round versions of the analyzed standards (**Rijndael-256** 14R, **Rijnd
 │   ├── verify_rijndael256_mc_law.py      # Theorem 2(1)-(3) diffusion, cosets, full 2^24 sweep, 6R--9R formulas
 │   ├── verify_rijndael256_ks_solver.py   # Theorem 3 exact 2^16 KS solver (300 keys + live blind 7R recovery)
 │   └── verify_512cp_5r_rijndael256_dl.py # Fast 16-bit/col CPU slice + Parseval z-score audit (512-CP 5R R256)
-└── data/                                 # 7 archived machine-readable JSON logs of all live GPU & CPU runs
+├── data/                                 # 7 archived machine-readable JSON logs of all live GPU & CPU runs
+└── docs/                                 # Interactive bilingual (EN/PL) GitHub Pages visualizer (live JS crypto)
 ```
 
 ---
