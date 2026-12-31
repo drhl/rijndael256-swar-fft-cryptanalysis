@@ -113,7 +113,7 @@
   }
 
   .topbar-inner {
-    max-width: 1280px;
+    max-width: 1260px;
     margin: 0 auto;
     padding: 12px 20px;
     display: flex;
@@ -135,8 +135,9 @@
   }
 
   .brand-mark {
-    width: 34px;
+    min-width: 36px;
     height: 30px;
+    padding: 0 7px;
     border-radius: 8px;
     display: grid;
     place-items: center;
@@ -150,7 +151,7 @@
   .nav-links {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 6px;
     flex-wrap: wrap;
   }
 
@@ -159,7 +160,7 @@
     text-decoration: none;
     font-size: 0.83rem;
     font-weight: 600;
-    padding: 6px 10px;
+    padding: 6px 11px;
     border-radius: 999px;
     transition: background 0.18s, color 0.18s;
   }
@@ -188,9 +189,9 @@
     background: transparent;
     color: var(--text-muted);
     font-family: var(--font-mono);
-    font-size: 0.76rem;
+    font-size: 0.77rem;
     font-weight: 700;
-    padding: 5px 10px;
+    padding: 5px 11px;
     border-radius: 999px;
     cursor: pointer;
     transition: all 0.16s;
@@ -219,12 +220,12 @@
 
   /* Layout */
   .container {
-    max-width: 1280px;
+    max-width: 1260px;
     margin: 0 auto;
     padding: 26px 20px 72px;
   }
 
-  .hero { padding: 20px 0 22px; }
+  .hero { padding: 22px 0 22px; }
 
   .eyebrow-row {
     display: flex;
@@ -250,7 +251,7 @@
     border-radius: 999px;
   }
 
-  .kat-pill {
+  .status-pill {
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -266,10 +267,10 @@
 
   h1 {
     margin: 0 0 12px;
-    font-size: clamp(1.7rem, 3.1vw, 2.5rem);
+    font-size: clamp(1.72rem, 3.1vw, 2.48rem);
     line-height: 1.16;
     letter-spacing: -0.025em;
-    max-width: 1020px;
+    max-width: 1000px;
   }
 
   .hero-sub {
@@ -310,7 +311,7 @@
   .kpi-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 13px;
+    gap: 14px;
     margin-bottom: 30px;
   }
 
@@ -318,8 +319,10 @@
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 15px 15px 13px;
+    padding: 15px 16px 14px;
     box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
   }
 
   .kpi-card.highlight {
@@ -328,7 +331,7 @@
   }
 
   .kpi-label {
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
@@ -338,7 +341,7 @@
 
   .kpi-val {
     font-family: var(--font-mono);
-    font-size: 1.24rem;
+    font-size: 1.26rem;
     font-weight: 800;
     color: var(--text);
     line-height: 1.2;
@@ -348,7 +351,7 @@
   .kpi-card.highlight .kpi-val { color: var(--cyan); }
 
   .kpi-note {
-    font-size: 0.78rem;
+    font-size: 0.79rem;
     color: var(--text-muted);
     line-height: 1.38;
   }
@@ -356,7 +359,7 @@
   .badge {
     display: inline-block;
     font-family: var(--font-mono);
-    font-size: 0.71rem;
+    font-size: 0.72rem;
     font-weight: 700;
     padding: 2px 8px;
     border-radius: 999px;
@@ -376,7 +379,7 @@
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: 18px;
-    padding: 24px 25px 26px;
+    padding: 24px 26px 26px;
     margin-bottom: 26px;
     box-shadow: var(--shadow);
   }
@@ -394,7 +397,7 @@
 
   .module-num {
     font-family: var(--font-mono);
-    font-size: 0.73rem;
+    font-size: 0.74rem;
     font-weight: 800;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -404,15 +407,15 @@
 
   .module-head h2 {
     margin: 0 0 6px;
-    font-size: 1.38rem;
+    font-size: 1.4rem;
     letter-spacing: -0.02em;
   }
 
   .module-desc {
     margin: 0;
     color: var(--text-muted);
-    font-size: 0.92rem;
-    max-width: 850px;
+    font-size: 0.93rem;
+    max-width: 860px;
   }
 
   /* Buttons & Pills */
@@ -423,7 +426,7 @@
     font-family: var(--font-sans);
     font-size: 0.83rem;
     font-weight: 600;
-    padding: 8px 13px;
+    padding: 8px 14px;
     border-radius: var(--radius-sm);
     cursor: pointer;
     transition: all 0.16s;
@@ -437,15 +440,15 @@
   .btn-primary:hover { filter: brightness(1.08); color: #06101c; }
   .btn-emerald { background: var(--emerald); color: #061510; border-color: transparent; font-weight: 700; }
   .btn-emerald:hover { filter: brightness(1.08); color: #061510; }
-  .btn-sm { padding: 5px 10px; font-size: 0.77rem; }
+  .btn-sm { padding: 5px 10px; font-size: 0.78rem; }
 
-  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 
   .pill {
     border: 1px solid var(--border);
     background: var(--bg-inset);
     color: var(--text-muted);
-    font-size: 0.8rem;
+    font-size: 0.81rem;
     font-weight: 600;
     padding: 7px 12px;
     border-radius: 10px;
@@ -462,10 +465,10 @@
     background: var(--bg-inset);
     border: 1px solid var(--border);
     border-radius: var(--radius-sm);
-    padding: 11px 14px;
+    padding: 12px 15px;
     font-family: var(--font-mono);
-    font-size: 0.82rem;
-    line-height: 1.58;
+    font-size: 0.83rem;
+    line-height: 1.6;
     overflow-x: auto;
   }
 
@@ -473,7 +476,7 @@
     background: var(--bg-inset);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 15px 17px;
+    padding: 16px 18px;
   }
 
   .subcard h3 { margin: 0 0 8px; font-size: 1rem; letter-spacing: -0.01em; }
@@ -679,20 +682,20 @@
     background: var(--bg-inset);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 15px 17px;
+    padding: 16px 18px;
     margin-bottom: 16px;
   }
 
   .log-bar-row {
     display: grid;
-    grid-template-columns: 220px 1fr 125px;
+    grid-template-columns: 210px 1fr 120px;
     gap: 12px;
     align-items: center;
     margin-bottom: 9px;
   }
 
-  .log-bar-label { font-size: 0.81rem; font-weight: 600; color: var(--text); }
-  .log-bar-val { font-family: var(--font-mono); font-size: 0.79rem; font-weight: 700; text-align: right; }
+  .log-bar-label { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+  .log-bar-val { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; text-align: right; }
 
   .bar-track {
     height: 11px;
@@ -707,18 +710,18 @@
   .data-table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.82rem;
+    font-size: 0.83rem;
   }
 
   .data-table th, .data-table td {
-    padding: 9px 9px;
+    padding: 9px 10px;
     text-align: left;
     border-bottom: 1px solid var(--border);
   }
 
   .data-table th {
     font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-size: 0.73rem;
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: var(--text-muted);
@@ -762,7 +765,7 @@
     .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .two-col { grid-template-columns: 1fr; }
     .log-bar-row { grid-template-columns: 145px 1fr 96px; }
-    section.module { padding: 17px 14px 20px; }
+    section.module { padding: 18px 15px 20px; }
     .r256-matrix { grid-template-columns: repeat(8, minmax(26px, 1fr)); grid-template-rows: repeat(4, 38px); }
   }
 </style>
@@ -799,7 +802,7 @@
   <section class="hero">
     <div class="eyebrow-row">
       <span class="eyebrow" data-i18n="heroEyebrow">Single-Key · Full-Key-Space · Chosen-Plaintext Cryptanalysis</span>
-      <span id="katBadge" class="kat-pill">Checking Rijndael-256 KATs...</span>
+      <span id="katBadge" class="status-pill">Checking Rijndael-256 KATs...</span>
     </div>
     <h1 data-i18n="heroTitle">Practical End-to-End Key Recovery on 7-Round Rijndael-256 &amp; Improved Integral Attacks up to 9 Rounds</h1>
     <p class="hero-sub" data-i18n="heroSub">
@@ -2329,6 +2332,20 @@
   /* =========================================================================
    * 8. APPLY LANGUAGE, THEME, AND WIRE ALL EVENTS
    * ========================================================================= */
+  function updateKatBadge() {
+    const katEl = document.getElementById("katBadge");
+    if (!katEl) return;
+    if (katsOk) {
+      katEl.textContent = STATE.lang === "pl"
+        ? "✓ Oficjalne KAT #1 i #2 Rijndael-256: PASS (Live JS)"
+        : "✓ Official Rijndael-256 KAT #1 & #2: PASS (Live JS)";
+    } else {
+      katEl.textContent = "✗ KAT MISMATCH";
+      katEl.style.color = "var(--rose)";
+      katEl.style.background = "var(--rose-bg)";
+    }
+  }
+
   function applyI18n() {
     const dict = I18N[STATE.lang];
     document.documentElement.lang = STATE.lang;
@@ -2338,6 +2355,7 @@
     });
     document.getElementById("langEnBtn").classList.toggle("active", STATE.lang === "en");
     document.getElementById("langPlBtn").classList.toggle("active", STATE.lang === "pl");
+    updateKatBadge();
     renderModule1();
     renderSwarPanel();
     renderKsMatrix();
@@ -2396,9 +2414,6 @@
 
   // Boot & live in-browser self-tests!
   const katsOk = verifyOfficialKATs();
-  const katEl = document.getElementById("katBadge");
-  katEl.textContent = katsOk ? "✓ Official Rijndael-256 KAT #1 & #2: PASS (Live JS)" : "✗ KAT MISMATCH";
-  if (!katsOk) { katEl.style.color = "var(--rose)"; katEl.style.background = "var(--rose-bg)"; }
 
   applyTheme();
   applyI18n();
